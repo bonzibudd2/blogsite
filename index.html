@@ -1,8 +1,13 @@
-<!-- figure out why header isn't wrapping after nav -->
 <!DOCTYPE html>
 <html>
   <head> <!-- Info about page, external resources -->
   <style>
+    body {
+      background-color: #333333;
+      padding: 0px;
+      margin: 0px;
+      font-family: Tahoma, Verdana;
+    }
     ul {
       list-style-type: none;
       overflow: hidden;
@@ -10,6 +15,9 @@
     ul li {
       float:left;
       }
+    h1 {
+      color:#FFFF00;
+    }
   </style>
     <meta charset="UTF-8">
     <!-- meta=metadata. -->
@@ -19,16 +27,14 @@
     <title>Eli Farmer</title>
     
   </head>
-  <body style="background-color: #333333;">
+  <body>
     <header>
       <nav>
         <ul>
-          <li>Home</li>
           <li>Blogs</li>
-          <li>Portfolio</li>
         </ul>
       </nav>
-      <h1 style="color:#FFFF00;">Home</h1>
+      <h1>Home</h1>
     </header>
     <main>
       
@@ -45,4 +51,9 @@ random notes
  - lists have a bullet point by default
  - "float" positions elements in relation to others in same group
  - DO NOT place comments inside of css tags
+ - overflow: hidden seems to force later items to a new line when the item is floating
+ - padding: space around content INSIDE borders
+   - 4 values: top right bottom left
+   - 2 values: top/bottom, left/right
+ - margin: space around content OUTSIDE borders
 -->
