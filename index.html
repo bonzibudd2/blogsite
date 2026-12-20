@@ -1,24 +1,7 @@
 <!DOCTYPE html>
 <html>
   <head> <!-- Info about page, external resources -->
-  <style>
-    body {
-      background-color: #333333;
-      padding: 0px;
-      margin: 0px;
-      font-family: Tahoma, Verdana;
-    }
-    ul {
-      list-style-type: none;
-      overflow: hidden;
-      }
-    ul li {
-      float:left;
-      }
-    h1 {
-      color:#FFFF00;
-    }
-  </style>
+    <link rel="stylesheet" href="styles.css">
     <meta charset="UTF-8">
     <!-- meta=metadata. -->
     <meta name="description" content="Eli's personal blog and portfolio">
@@ -30,17 +13,19 @@
   <body>
     <header>
       <nav>
-        <ul>
-          <li>Blogs</li>
+        <ul class="n">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="blogs.html">Blogs</a></li>
         </ul>
       </nav>
       <h1>Home</h1>
+      <h2>Eli Farmer</h2>
     </header>
     <main>
-      
+      <p>Check out my new post on the "Blogs" tab!</p>
     </main>
     <footer>
-      
+      © 2026 Eli Farmer
     </footer>
   </body>
 </html>
@@ -56,4 +41,7 @@ random notes
    - 4 values: top right bottom left
    - 2 values: top/bottom, left/right
  - margin: space around content OUTSIDE borders
+ - inline class reference [ <p class="x"></p> ]
+ - Don't put lists inside of paragraphs, it breaks formatting
+ - Put <br> inside of paragraphs to keep consistent formatting
 -->
