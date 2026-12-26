@@ -1,6 +1,6 @@
     body {
-      background-color: #333333;
-      padding: 0px;
+      background-color: #303340;
+      padding: 1px;
       margin: 0px;
       font-family: Arial, Tahoma, Verdana;
       color: #CCFFFF;
@@ -25,6 +25,8 @@
       }
     h1 {
       color: #FFFF00;
+      padding-left: 10px;
+      padding-right: 10px;
     }
     h2 {
       color: white;
@@ -37,16 +39,27 @@
     .i {
     text-indent: 50px;
     }
-    footer {
-
-
+    header {
+      margin: 0px 0px 30px 0px;
+    }
+      main {
+      min-height: 512px;
+      background-color: #202230;
+      padding: 10px 0px 10px 0px;
+    }
+    footer div {
       width: 100%;
       background-color: #553311;
       text-align: center;
+      color: #AAAAAA;
     }
+
 a {
 color: #6666FF
 }
 a:visited {
 color: #FF66FF
+}
+div.c {
+  color: #FFCCFF;
 }
